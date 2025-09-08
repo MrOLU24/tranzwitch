@@ -51,15 +51,15 @@ export default function Hero() {
       </div>
 
       <div className="w-full pb-4 sm:pb-6 lg:pb-8">
-        <div className="container mx-auto px-4 sm:px-6 md:px-8 lg:px-16 xl:px-24 2xl:px-32">
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-6">
-            <span className="text-xs sm:text-sm text-gray-300 font-medium whitespace-nowrap">
+        <div className="container mx-auto px-4 mr-20 sm:px-6 md:px-8 lg:px-16 xl:px-24 2xl:px-32">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-6 sm:gap-6">
+            <span className="text-3xl text-gray-300 font-light whitespace-nowrap">
               Partners
             </span>
 
             <div className="bg-white/10 backdrop-blur-sm rounded-full px-4 sm:px-6 py-2 sm:py-3 flex items-center space-x-2 sm:space-x-4 border border-white/10">
-              <div className="flex items-center space-x-2 sm:space-x-3">
-                <span className="text-white font-bold text-sm sm:text-lg">
+              <div className="flex items-center space-x-2 sm:space-x-5">
+                <span className="text-white font-bold text-3xl">
                   tecvator
                 </span>
 
